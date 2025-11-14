@@ -1,0 +1,20 @@
+pip install jsbsim
+pip install geopy
+pip install pymap3d
+pip install tensorboard
+pip install py_trees
+pip install tqdm
+pip install gymnasium
+pip install stable-baselines3
+pip install matplotlib
+
+pip install numpy-1.26.4-cp39-cp39-win_amd64.whl
+pip install torch-2.2.0+cpu-cp39-cp39-win_amd64.whl
+pip install pyproj-3.xx-cp39-cp39-win_amd64.whl
+pip install opencv_python-4.xx-cp39-cp39-win_amd64.whl
+
+pip install geopy pymap3d py_trees tqdm tensorboard gymnasium stable-baselines3
+
+numpy-1.26.4-cp39-cp39-win_amd64.whl
+
+pip install *.whl
